@@ -1,1 +1,1 @@
-# Text-Summarizer-Project-Data-Science
+# Text-Summarizer-Project
